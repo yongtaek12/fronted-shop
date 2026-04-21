@@ -30,3 +30,7 @@ pnpm-debug.log*
 out
 gen
 build
+
+# Claude Code generated files
+.claude/
+duplicated-indexed-files-in-node_modules.json
